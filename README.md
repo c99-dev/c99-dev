@@ -15,12 +15,6 @@
 - **웹 · 실시간 통신:** TypeScript · React · Node.js/NestJS · Redis · Socket.IO · WebRTC
 - **프로젝트에서 활용:** Gemini API · FAISS · Rust/WebAssembly
 
-## 📊 GitHub 활동
-
-![공개 저장소 기준 GitHub 활동 통계](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=c99-dev&theme=tokyonight)
-![공개 저장소의 언어별 분포](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=c99-dev&theme=tokyonight)
-![GitHub 기여 활동 그래프](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=c99-dev&theme=tokyonight)
-
 ## 🤖 AI 사용
 
 <!-- ai-tokens:start -->
